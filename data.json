@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T22:30+09:00",
+ "generated_at": "2026-12-01T22:34+09:00",
  "summary": {
   "total_bottles": 161,
   "stock_bottles": 106,
@@ -369,17 +369,9 @@
     {
      "brand": "アサヒ ゴールド",
      "volume_ml": 500,
-     "quantity": 1,
+     "quantity": 3,
      "expiry": "2027-01",
      "note": "第2弾24本セット",
-     "category": "happoshu"
-    },
-    {
-     "brand": "アサヒ ゴールド",
-     "volume_ml": 500,
-     "quantity": 2,
-     "expiry": "2027-01",
-     "note": "「新」デザイン・第2弾24本セット",
      "category": "happoshu"
     },
     {
