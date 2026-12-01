@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-01T22:37+09:00",
+ "generated_at": "2026-12-01T23:04+09:00",
  "summary": {
   "total_bottles": 161,
   "stock_bottles": 106,
   "listed_sets": 2,
   "listed_bottles": 55,
   "listed_value_yen": 8460,
-  "sold_sets": 0,
-  "sold_bottles": 0,
-  "sold_value_yen": 0
+  "sold_sets": 8,
+  "sold_bottles": 208,
+  "sold_value_yen": 14080
  },
  "categories": {
   "beer": "生ビール・プレミアム",
@@ -307,13 +307,93 @@
  ],
  "bundles": [
   {
+   "id": "past01",
+   "title": "【期限間近特価】お酒セット合計20本（350ml×9本・500ml×11本）",
+   "price_yen": 1440,
+   "bottles": 20,
+   "per_bottle_yen": 72,
+   "url": "https://jmty.jp/fukuoka/sale-adl/article-1q0raq",
+   "note": "過去売却（6/27投稿・管理開始前分）",
+   "items": []
+  },
+  {
+   "id": "past02",
+   "title": "【値下げ中】お酒セット（350ml×10本・500ml×1本）",
+   "price_yen": 640,
+   "bottles": 11,
+   "per_bottle_yen": 58,
+   "url": "https://jmty.jp/fukuoka/sale-adl/article-1r2rkr",
+   "note": "過去売却（8/30投稿・管理開始前分）",
+   "items": []
+  },
+  {
+   "id": "past03",
+   "title": "【特価】アサヒ生ジョッキ缶入り！ビール・チューハイ詰め合わせ 計31本セット",
+   "price_yen": 2000,
+   "bottles": 31,
+   "per_bottle_yen": 65,
+   "url": "https://jmty.jp/fukuoka/sale-adl/article-1r5yj2",
+   "note": "過去売却（9/13投稿・管理開始前分）",
+   "items": []
+  },
+  {
+   "id": "past04",
+   "title": "【特価】スタイルフリー入り！ビール・サワー 豪華27本セット",
+   "price_yen": 2000,
+   "bottles": 27,
+   "per_bottle_yen": 74,
+   "url": "https://jmty.jp/fukuoka/sale-adl/article-1r65hs",
+   "note": "過去売却（9/22投稿・管理開始前分）",
+   "items": []
+  },
+  {
+   "id": "past05",
+   "title": "【特価】サン生・GOLD入り！ビール・サワー 豪華31本セット",
+   "price_yen": 2000,
+   "bottles": 31,
+   "per_bottle_yen": 65,
+   "url": "https://jmty.jp/fukuoka/sale-adl/article-1r64vp",
+   "note": "過去売却（10/26投稿・管理開始前分）",
+   "items": []
+  },
+  {
+   "id": "past06",
+   "title": "【特価】晴れ風・GOLD入り！ビール・サワー 豪華24本セット",
+   "price_yen": 2000,
+   "bottles": 24,
+   "per_bottle_yen": 83,
+   "url": "https://jmty.jp/fukuoka/sale-adl/article-1r65zi",
+   "note": "過去売却（10/30投稿・管理開始前分）",
+   "items": []
+  },
+  {
+   "id": "past07",
+   "title": "【特価】グッドエール入り！ビール・サワー 豪華32本セット",
+   "price_yen": 2000,
+   "bottles": 32,
+   "per_bottle_yen": 62,
+   "url": "https://jmty.jp/fukuoka/sale-adl/article-1r63cl",
+   "note": "過去売却（11/1投稿・管理開始前分）",
+   "items": []
+  },
+  {
+   "id": "past08",
+   "title": "【特価】マルエフ入り！ビール・サワー計32本セット",
+   "price_yen": 2000,
+   "bottles": 32,
+   "per_bottle_yen": 62,
+   "url": "https://jmty.jp/fukuoka/sale-adl/article-1r5zul",
+   "note": "過去売却（11/1投稿・管理開始前分）",
+   "items": []
+  },
+  {
    "id": "set01",
    "title": "【新品31本】1本128円！生ビール・酎ハイ詰め合わせ（マルエフ・晴れ風入り）",
    "price_yen": 3980,
    "bottles": 31,
    "per_bottle_yen": 128,
    "url": "https://jmty.jp/s/fukuoka/sale-adl/article-1tl8da",
-   "note": "出品中（12/1再投稿・3980円・ジャンルビール設定済・下限目安3,800円・残り在庫130本）",
+   "note": "出品中（12/1再投稿・3980円・ジャンルビール設定済・下限目安3,800円）",
    "items": [
     {
      "brand": "アサヒ ゴールド",
@@ -417,8 +497,120 @@
    ]
   }
  ],
- "sold": [],
- "monthly": [],
+ "sold": [
+  {
+   "bundle_id": "past01",
+   "sold_date": "2026-06-30",
+   "title": "【期限間近特価】お酒セット合計20本（350ml×9本・500ml×11本）",
+   "bottles": 20,
+   "listed_price_yen": 1440,
+   "sold_price_yen": 1440,
+   "url": "https://jmty.jp/fukuoka/sale-adl/article-1q0raq",
+   "note": "過去売却（6/27投稿・管理開始前分）"
+  },
+  {
+   "bundle_id": "past02",
+   "sold_date": "2026-08-31",
+   "title": "【値下げ中】お酒セット（350ml×10本・500ml×1本）",
+   "bottles": 11,
+   "listed_price_yen": 640,
+   "sold_price_yen": 640,
+   "url": "https://jmty.jp/fukuoka/sale-adl/article-1r2rkr",
+   "note": "過去売却（8/30投稿・管理開始前分）"
+  },
+  {
+   "bundle_id": "past03",
+   "sold_date": "2026-09-30",
+   "title": "【特価】アサヒ生ジョッキ缶入り！ビール・チューハイ詰め合わせ 計31本セット",
+   "bottles": 31,
+   "listed_price_yen": 2000,
+   "sold_price_yen": 2000,
+   "url": "https://jmty.jp/fukuoka/sale-adl/article-1r5yj2",
+   "note": "過去売却（9/13投稿・管理開始前分）"
+  },
+  {
+   "bundle_id": "past04",
+   "sold_date": "2026-09-30",
+   "title": "【特価】スタイルフリー入り！ビール・サワー 豪華27本セット",
+   "bottles": 27,
+   "listed_price_yen": 2000,
+   "sold_price_yen": 2000,
+   "url": "https://jmty.jp/fukuoka/sale-adl/article-1r65hs",
+   "note": "過去売却（9/22投稿・管理開始前分）"
+  },
+  {
+   "bundle_id": "past05",
+   "sold_date": "2026-10-31",
+   "title": "【特価】サン生・GOLD入り！ビール・サワー 豪華31本セット",
+   "bottles": 31,
+   "listed_price_yen": 2000,
+   "sold_price_yen": 2000,
+   "url": "https://jmty.jp/fukuoka/sale-adl/article-1r64vp",
+   "note": "過去売却（10/26投稿・管理開始前分）"
+  },
+  {
+   "bundle_id": "past06",
+   "sold_date": "2026-10-31",
+   "title": "【特価】晴れ風・GOLD入り！ビール・サワー 豪華24本セット",
+   "bottles": 24,
+   "listed_price_yen": 2000,
+   "sold_price_yen": 2000,
+   "url": "https://jmty.jp/fukuoka/sale-adl/article-1r65zi",
+   "note": "過去売却（10/30投稿・管理開始前分）"
+  },
+  {
+   "bundle_id": "past07",
+   "sold_date": "2026-11-30",
+   "title": "【特価】グッドエール入り！ビール・サワー 豪華32本セット",
+   "bottles": 32,
+   "listed_price_yen": 2000,
+   "sold_price_yen": 2000,
+   "url": "https://jmty.jp/fukuoka/sale-adl/article-1r63cl",
+   "note": "過去売却（11/1投稿・管理開始前分）"
+  },
+  {
+   "bundle_id": "past08",
+   "sold_date": "2026-11-30",
+   "title": "【特価】マルエフ入り！ビール・サワー計32本セット",
+   "bottles": 32,
+   "listed_price_yen": 2000,
+   "sold_price_yen": 2000,
+   "url": "https://jmty.jp/fukuoka/sale-adl/article-1r5zul",
+   "note": "過去売却（11/1投稿・管理開始前分）"
+  }
+ ],
+ "monthly": [
+  {
+   "month": "2026-06",
+   "sets": 1,
+   "bottles": 20,
+   "value_yen": 1440
+  },
+  {
+   "month": "2026-08",
+   "sets": 1,
+   "bottles": 11,
+   "value_yen": 640
+  },
+  {
+   "month": "2026-09",
+   "sets": 2,
+   "bottles": 58,
+   "value_yen": 4000
+  },
+  {
+   "month": "2026-10",
+   "sets": 2,
+   "bottles": 55,
+   "value_yen": 4000
+  },
+  {
+   "month": "2026-11",
+   "sets": 2,
+   "bottles": 64,
+   "value_yen": 4000
+  }
+ ],
  "pricing": {
   "strategy": {
    "name": "ディスカウント店1割引ルール（強気ライン）",
