@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>お酒在庫</title>
+<meta name="description" content="お酒の在庫・ジモティー出品・売上をスマホで確認する台帳アプリ">
+<meta name="theme-color" content="#f7f3ec" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141110" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="お酒在庫">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<style>
+  :root{
+    --bg:#f7f3ec; --card:#ffffff; --card-2:#fdfaf5; --ink:#231a12; --ink-2:#6d5f52; --ink-3:#9a8b7c;
+    --line:#e8e0d3; --amber:#c2761a; --amber-soft:#fdf0dc; --amber-ink:#8a4e08;
+    --green:#1f7a4d; --green-soft:#e3f3ea; --red:#b4342c; --red-soft:#fbe6e3; --blue:#2b5f8f; --blue-soft:#e6eefa;
+    --shadow:0 1px 2px rgba(60,40,20,.06), 0 6px 18px rgba(60,40,20,.05);
+    --radius:16px; --tab-h:64px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#141110; --card:#1e1a17; --card-2:#241f1b; --ink:#f3ece2; --ink-2:#b9ac9c; --ink-3:#857a6d;
+      --line:#332c26; --amber:#e5a34a; --amber-soft:#3a2a15; --amber-ink:#f0c184;
+      --green:#5fc48c; --green-soft:#172a20; --red:#ef8f84; --red-soft:#321a17; --blue:#8db4e0; --blue-soft:#182432;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 22px rgba(0,0,0,.35);
+    }
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",Meiryo,sans-serif;
+    font-size:16px; line-height:1.5; -webkit-text-size-adjust:100%;
+    padding-bottom:calc(var(--tab-h) + env(safe-area-inset-bottom) + 16px);
+  }
+  .wrap{max-width:560px;margin:0 auto;padding:0 16px}
+  header.app{padding:calc(env(safe-area-inset-top) + 18px) 0 10px}
+  .brandline{display:flex;align-items:center;gap:10px}
+  .logo{width:38px;height:38px;flex:0 0 auto;border-radius:11px;background:var(--amber-soft);display:grid;place-items:center;font-size:21px}
+  h1{font-size:22px;line-height:1.2;margin:0;letter-spacing:.02em}
+  .sub{font-size:12px;color:var(--ink-3);margin-top:2px}
+  .updated{font-size:11px;color:var(--ink-3);margin:8px 0 0}
+
+  /* summary */
+  .summary{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0 4px}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:12px 13px;box-shadow:var(--shadow)}
+  .stat .k{font-size:11.5px;color:var(--ink-2);display:flex;align-items:center;gap:5px;font-weight:600}
+  .stat .v{font-size:24px;font-weight:800;letter-spacing:-.01em;margin-top:2px;font-variant-numeric:tabular-nums}
+  .stat .v small{font-size:12px;font-weight:700;color:var(--ink-2);margin-left:2px}
+  .stat .n{font-size:11.5px;color:var(--ink-3);margin-top:1px}
+  .stat.accent{background:linear-gradient(160deg,var(--amber-soft),var(--card));border-color:transparent}
+  .stat.accent .v{color:var(--amber-ink)}
+
+  /* controls */
+  .controls{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0 8px;margin-top:8px}
+  .search{position:relative}
+  .search input{
+    width:100%;padding:12px 14px 12px 40px;font-size:16px;color:var(--ink);background:var(--card);
+    border:1px solid var(--line);border-radius:12px;outline:none;box-shadow:var(--shadow);
+  }
+  .search input:focus{border-color:var(--amber)}
+  .search .ic{position:absolute;left:13px;top:50%;transform:translateY(-50%);color:var(--ink-3);font-size:15px}
+  .chips{display:flex;gap:8px;overflow-x:auto;padding:10px 0 2px;scrollbar-width:none;-ms-overflow-style:none}
+  .chips::-webkit-scrollbar{display:none}
+  .chip{
+    flex:0 0 auto;border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+    padding:7px 13px;border-radius:999px;font-size:13px;font-weight:700;cursor:pointer;white-space:nowrap;
+  }
+  .chip[aria-pressed="true"]{background:var(--amber);border-color:var(--amber);color:#fff}
+  .sortRow{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:6px}
+  .sortRow .count{font-size:12px;color:var(--ink-3)}
+  select{
+    -webkit-appearance:none;appearance:none;background:var(--card);color:var(--ink);
+    border:1px solid var(--line);border-radius:10px;padding:8px 30px 8px 11px;font-size:13px;font-weight:600;
+    background-image:linear-gradient(45deg,transparent 50%,var(--ink-3) 50%),linear-gradient(135deg,var(--ink-3) 50%,transparent 50%);
+    background-position:calc(100% - 15px) 55%,calc(100% - 10px) 55%;
+    background-size:5px 5px,5px 5px;background-repeat:no-repeat;
+  }
+
+  /* list */
+  .list{display:flex;flex-direction:column;gap:9px;margin-top:4px}
+  .item{display:flex;gap:12px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 13px;box-shadow:var(--shadow)}
+  .qty{flex:0 0 auto;min-width:46px;height:46px;border-radius:12px;background:var(--amber-soft);color:var(--amber-ink);display:grid;place-items:center;font-weight:800;font-size:17px;line-height:1;font-variant-numeric:tabular-nums;padding:0 6px}
+  .qty span{font-size:9.5px;font-weight:700;display:block;text-align:center;margin-top:1px}
+  .body{flex:1 1 auto;min-width:0}
+  .name{font-size:14.5px;font-weight:700;line-height:1.35;word-break:break-word}
+  .meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;align-items:center}
+  .tag{font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;background:var(--card-2);border:1px solid var(--line);color:var(--ink-2)}
+  .tag.vol{color:var(--blue);background:var(--blue-soft);border-color:transparent}
+  .tag.cat{color:var(--ink-2)}
+  .note{font-size:11.5px;color:var(--ink-3);margin-top:5px;line-height:1.4}
+  .warn{display:inline-flex;align-items:center;gap:4px;font-size:11px;font-weight:800;padding:3px 9px;border-radius:999px;margin-top:7px}
+  .warn.soon{background:var(--red-soft);color:var(--red)}
+  .warn.sec{background:var(--amber-soft);color:var(--amber-ink)}
+  .empty{text-align:center;color:var(--ink-3);font-size:13.5px;padding:34px 12px;line-height:1.7}
+
+  /* sets */
+  .set{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:15px 15px 13px;box-shadow:var(--shadow);margin-bottom:12px}
+  .setHead{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+  .setId{font-size:11px;font-weight:800;letter-spacing:.06em;color:var(--amber-ink);background:var(--amber-soft);padding:3px 8px;border-radius:6px}
+  .price{text-align:right;flex:0 0 auto}
+  .price b{font-size:23px;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+  .price .per{font-size:11px;color:var(--ink-3);display:block}
+  .setTitle{font-size:14.5px;font-weight:700;margin:9px 0 0;line-height:1.45;word-break:break-word}
+  .setMeta{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+  .breakdown{margin-top:12px;border-top:1px dashed var(--line);padding-top:10px}
+  .breakdown h3{font-size:11.5px;color:var(--ink-3);margin:0 0 6px;font-weight:800;letter-spacing:.04em}
+  .bdRow{display:flex;justify-content:space-between;gap:10px;padding:5px 0;font-size:13px;align-items:flex-start}
+  .bdRow .b{flex:1 1 auto;min-width:0;word-break:break-word}
+  .bdRow .q{flex:0 0 auto;font-variant-numeric:tabular-nums;font-weight:700;color:var(--ink-2)}
+  .bdRow .q small{color:var(--ink-3);font-weight:600;margin-left:3px}
+  .btn{
+    display:flex;align-items:center;justify-content:center;gap:7px;margin-top:12px;padding:13px;
+    background:var(--amber);color:#fff;font-weight:800;font-size:14.5px;border-radius:12px;text-decoration:none;
+  }
+  .btn.secondary{background:transparent;color:var(--ink-2);border:1px solid var(--line)}
+
+  /* sales */
+  .panel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:15px;box-shadow:var(--shadow);margin-bottom:12px}
+  .panel h2{font-size:14.5px;margin:0 0 4px;display:flex;align-items:center;gap:7px}
+  .panel .lead{font-size:12.5px;color:var(--ink-2);margin:0 0 10px;line-height:1.6}
+  .kv{display:flex;justify-content:space-between;padding:9px 0;border-top:1px solid var(--line);font-size:13.5px}
+  .kv:first-of-type{border-top:none}
+  .kv .k{color:var(--ink-3);font-weight:600}
+  .kv .v{font-weight:800;font-variant-numeric:tabular-nums}
+  table{width:100%;border-collapse:collapse;font-size:12.5px}
+  th,td{text-align:left;padding:7px 4px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{color:var(--ink-3);font-weight:700;font-size:11px;white-space:nowrap}
+  td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+  td.floor{font-weight:800;color:var(--amber-ink)}
+  .grp{font-size:12px;font-weight:800;color:var(--ink-2);margin:14px 0 2px}
+  .pill{display:inline-block;font-size:11px;font-weight:700;color:var(--ink-2);background:var(--card-2);border:1px solid var(--line);border-radius:999px;padding:3px 9px;margin:3px 4px 0 0}
+  .okBig{display:flex;align-items:center;gap:10px;background:var(--green-soft);color:var(--green);border-radius:12px;padding:12px 13px;font-size:13px;font-weight:700;line-height:1.5}
+
+  /* tabs */
+  nav.tabs{
+    position:fixed;left:0;right:0;bottom:0;z-index:10;
+    background:var(--card);
+    background:color-mix(in srgb,var(--card) 92%,transparent);
+    -webkit-backdrop-filter:saturate(180%) blur(14px);backdrop-filter:saturate(180%) blur(14px);
+    border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom);
+  }
+  .tabsIn{display:flex;max-width:560px;margin:0 auto;height:var(--tab-h)}
+  .tab{
+    flex:1 1 0;border:none;background:none;color:var(--ink-3);font-size:11px;font-weight:800;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;cursor:pointer;padding:0;font-family:inherit;
+  }
+  .tab .e{font-size:20px;line-height:1}
+  .tab[aria-selected="true"]{color:var(--amber)}
+  .tab[aria-selected="true"] .e{transform:translateY(-1px)}
+  [hidden]{display:none !important}
+  .skeleton{height:72px;border-radius:14px;background:linear-gradient(90deg,var(--card-2),var(--card),var(--card-2));background-size:200% 100%;animation:sh 1.2s linear infinite;margin-bottom:9px}
+  @keyframes sh{to{background-position:-200% 0}}
+  .err{background:var(--red-soft);color:var(--red);border-radius:12px;padding:14px;font-size:13px;line-height:1.6}
+  button.retry{margin-top:8px;background:var(--red);color:#fff;border:none;border-radius:9px;padding:8px 14px;font-weight:700;font-family:inherit;font-size:13px}
+  footer.foot{text-align:center;color:var(--ink-3);font-size:10.5px;padding:22px 0 6px;line-height:1.7}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="app">
+    <div class="brandline">
+      <div class="logo" aria-hidden="true">🍺</div>
+      <div>
+        <h1>お酒在庫</h1>
+        <div class="sub">在庫・出品・売上の台帳</div>
+      </div>
+    </div>
+    <div class="updated" id="updated">読み込み中…</div>
+  </header>
+
+  <section class="summary" id="summary" aria-label="サマリー">
+    <div class="stat accent"><div class="k">🍶 累計本数</div><div class="v" data-k="total">–<small>本</small></div><div class="n">仕入れ総数</div></div>
+    <div class="stat"><div class="k">📦 未出品在庫</div><div class="v" data-k="stock">–<small>本</small></div><div class="n">手元に残っている在庫</div></div>
+    <div class="stat"><div class="k">🏷️ 出品中</div><div class="v" data-k="listed">–<small>セット</small></div><div class="n" data-k="listedNote">–</div></div>
+    <div class="stat"><div class="k">💰 売却済み</div><div class="v" data-k="sold">–<small>本</small></div><div class="n" data-k="soldNote">–</div></div>
+  </section>
+
+  <!-- 在庫 -->
+  <section id="tab-stock" role="tabpanel">
+    <div class="controls">
+      <div class="search">
+        <span class="ic" aria-hidden="true">🔍</span>
+        <input id="q" type="search" inputmode="search" placeholder="銘柄で検索（例：プレモル、翠）" aria-label="銘柄で検索" autocomplete="off">
+      </div>
+      <div class="chips" id="cats" role="group" aria-label="カテゴリで絞り込み"></div>
+      <div class="sortRow">
+        <span class="count" id="count">–</span>
+        <select id="sort" aria-label="並び替え">
+          <option value="expiry">賞味期限が近い順</option>
+          <option value="qty">本数が多い順</option>
+          <option value="volume">容量別</option>
+        </select>
+      </div>
+    </div>
+    <div class="list" id="stockList"><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div></div>
+  </section>
+
+  <!-- 出品中 -->
+  <section id="tab-listed" role="tabpanel" hidden>
+    <div id="setList"><div class="skeleton"></div><div class="skeleton"></div></div>
+  </section>
+
+  <!-- 売上・相場 -->
+  <section id="tab-sales" role="tabpanel" hidden>
+    <div id="salesBody"><div class="skeleton"></div></div>
+  </section>
+
+  <footer class="foot">在庫台帳から自動生成中 ／ 個人情報は掲載していません</footer>
+</div>
+
+<nav class="tabs" role="tablist" aria-label="表示切替">
+  <button class="tab" role="tab" aria-selected="true" data-tab="stock"><span class="e">📦</span><span id="tb-stock">在庫</span></button>
+  <button class="tab" role="tab" aria-selected="false" data-tab="listed"><span class="e">🏷️</span><span id="tb-listed">出品中</span></button>
+  <button class="tab" role="tab" aria-selected="false" data-tab="sales"><span class="e">💰</span><span id="tb-sales">売上・相場</span></button>
+</nav>
+
+<script>
+(function(){
+  "use strict";
+  var DATA = null, state = { q:"", cat:"all", sort:"expiry" };
+  var $ = function(s, r){ return (r||document).querySelector(s); };
+  var yen = function(n){ return "¥" + (n||0).toLocaleString("ja-JP"); };
+  var esc = function(s){ return String(s==null?"":s).replace(/[&<>"']/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); };
+
+  /* 賞味期限（YYYY-MM）→ 月末までの残り日数 */
+  function daysTo(y){
+    if(!y) return null;
+    var m = /^(\d{4})-(\d{2})/.exec(y); if(!m) return null;
+    var end = new Date(Number(m[1]), Number(m[2]), 0, 23, 59, 59); // 月末
+    return Math.floor((end - new Date()) / 86400000);
+  }
+  function expiryBadge(it){
+    var d = daysTo(it.expiry);
+    if(d === null || d > 120) return "";
+    if(d < 0)  return '<div class="warn soon">⚠︎ 期限切れ（' + esc(it.expiry) + '）</div>';
+    if(d <= 45) return '<div class="warn soon">⚠︎ 期限まであと' + d + '日</div>';
+    return '<div class="warn sec">⏳ 期限まで' + d + '日</div>';
+  }
+
+  /* ---------- サマリー ---------- */
+  function renderSummary(){
+    var s = DATA.summary;
+    $('[data-k="total"]').innerHTML = s.total_bottles.toLocaleString("ja-JP") + "<small>本</small>";
+    $('[data-k="stock"]').innerHTML = s.stock_bottles.toLocaleString("ja-JP") + "<small>本</small>";
+    $('[data-k="listed"]').innerHTML = s.listed_sets + "<small>セット</small>";
+    $('[data-k="listedNote"]').textContent = s.listed_bottles + "本・" + yen(s.listed_value_yen);
+    $('[data-k="sold"]').innerHTML = s.sold_bottles.toLocaleString("ja-JP") + "<small>本</small>";
+    $('[data-k="soldNote"]').textContent = s.sold_sets + "セット・" + yen(s.sold_value_yen);
+    var t = DATA.generated_at ? new Date(DATA.generated_at) : new Date();
+    var f = function(n){ return ("0"+n).slice(-2); };
+    $("#updated").textContent = "データ更新：" + t.getFullYear() + "/" + f(t.getMonth()+1) + "/" + f(t.getDate()) + " " + f(t.getHours()) + ":" + f(t.getMinutes());
+    $("#tb-stock").textContent = "在庫 " + s.stock_bottles;
+    $("#tb-listed").textContent = "出品中 " + s.listed_sets;
+    document.title = "お酒在庫（" + s.stock_bottles + "本）";
+  }
+
+  /* ---------- 在庫 ---------- */
+  function renderChips(){
+    var cats = [["all","すべて"],["beer",DATA.categories.beer],["happoshu",DATA.categories.happoshu],["chuhai",DATA.categories.chuhai]];
+    $("#cats").innerHTML = cats.map(function(c){
+      return '<button class="chip" data-cat="'+c[0]+'" aria-pressed="'+(state.cat===c[0])+'">'+esc(c[1])+'</button>';
+    }).join("");
+  }
+  function filtered(){
+    var q = state.q.trim().toLowerCase();
+    var rows = DATA.inventory.filter(function(it){
+      if(state.cat !== "all" && it.category !== state.cat) return false;
+      if(q && it.brand.toLowerCase().indexOf(q) < 0 && (it.note||"").toLowerCase().indexOf(q) < 0) return false;
+      return true;
+    });
+    if(state.sort === "qty"){
+      rows.sort(function(a,b){ return b.quantity - a.quantity || (a.expiry||"").localeCompare(b.expiry||""); });
+    } else if(state.sort === "volume"){
+      rows.sort(function(a,b){ return a.volume_ml - b.volume_ml || b.quantity - a.quantity; });
+    } else {
+      rows.sort(function(a,b){ return (a.expiry||"9999").localeCompare(b.expiry||"9999") || b.quantity - a.quantity; });
+    }
+    return rows;
+  }
+  function renderStock(){
+    var rows = filtered();
+    var totalQty = rows.reduce(function(s,it){ return s + it.quantity; }, 0);
+    $("#count").textContent = rows.length + "銘柄・" + totalQty + "本";
+    if(!rows.length){
+      $("#stockList").innerHTML = '<div class="empty">該当する在庫がありません。<br>検索語やカテゴリを変えてみてください。</div>';
+      return;
+    }
+    $("#stockList").innerHTML = rows.map(function(it){
+      return '<article class="item">'
+        + '<div class="qty">' + it.quantity + '<span>本</span></div>'
+        + '<div class="body">'
+        +   '<div class="name">' + esc(it.brand) + '</div>'
+        +   '<div class="meta">'
+        +     '<span class="tag vol">' + it.volume_ml + 'ml</span>'
+        +     '<span class="tag cat">' + esc(DATA.categories[it.category] || "") + '</span>'
+        +     '<span class="tag">期限 ' + esc(it.expiry || "–") + '</span>'
+        +   '</div>'
+        +   (it.note ? '<div class="note">' + esc(it.note) + '</div>' : '')
+        +   expiryBadge(it)
+        + '</div></article>';
+    }).join("");
+  }
+
+  /* ---------- 出品中 ---------- */
+  function renderSets(){
+    var soldIds = {};
+    DATA.sold.forEach(function(s){ soldIds[s.bundle_id] = true; });
+    var live = DATA.bundles.filter(function(b){ return !soldIds[b.id]; });
+    if(!live.length){
+      $("#setList").innerHTML = '<div class="empty">出品中のセットはありません。</div>';
+      return;
+    }
+    $("#setList").innerHTML = live.map(function(b){
+      var items = b.items.map(function(i){
+        var d = daysTo(i.expiry), flag = "";
+        if(d !== null && d <= 45) flag = '<span class="tag" style="color:var(--red);border-color:transparent;background:var(--red-soft)">期限近</span>';
+        return '<div class="bdRow"><div class="b">' + esc(i.brand) + ' ' + flag + '<div class="note" style="margin-top:2px">' + i.volume_ml + 'ml ／ 期限 ' + esc(i.expiry||"–") + '</div></div>'
+          + '<div class="q">' + i.quantity + '<small>本</small></div></div>';
+      }).join("");
+      return '<article class="set">'
+        + '<div class="setHead"><div><span class="setId">' + esc(b.id.toUpperCase()) + '</span></div>'
+        +   '<div class="price"><b>' + yen(b.price_yen) + '</b><span class="per">1本あたり ' + yen(b.per_bottle_yen) + '</span></div></div>'
+        + '<h2 class="setTitle">' + esc(b.title) + '</h2>'
+        + '<div class="setMeta"><span class="tag vol">' + b.bottles + '本</span>'
+        +   '<span class="tag">1本 ' + yen(b.per_bottle_yen) + '</span>'
+        +   (b.note ? '<span class="tag cat">' + esc(b.note) + '</span>' : '') + '</div>'
+        + '<div class="breakdown"><h3>内訳（' + b.items.length + '銘柄）</h3>' + items + '</div>'
+        + (b.url ? '<a class="btn" href="' + esc(b.url) + '" target="_blank" rel="noopener">ジモティーの出品ページを開く ↗</a>' : '')
+        + '</article>';
+    }).join("");
+  }
+
+  /* ---------- 売上・相場 ---------- */
+  function renderSales(){
+    var s = DATA.summary, html = "";
+
+    html += '<div class="panel"><h2>💰 売上サマリー</h2>'
+      + '<div class="kv"><span class="k">売却済み</span><span class="v">' + s.sold_sets + 'セット・' + s.sold_bottles + '本</span></div>'
+      + '<div class="kv"><span class="k">売上金額</span><span class="v">' + yen(s.sold_value_yen) + '</span></div>'
+      + '<div class="kv"><span class="k">出品中の想定売上</span><span class="v">' + yen(s.listed_value_yen) + '</span></div>'
+      + '<div class="kv"><span class="k">未出品在庫</span><span class="v">' + s.stock_bottles + '本</span></div>';
+
+    if(DATA.monthly.length){
+      html += '<div class="grp">月別集計</div><table><thead><tr><th>月</th><th class="num">セット</th><th class="num">本数</th><th class="num">金額</th></tr></thead><tbody>'
+        + DATA.monthly.map(function(m){
+            return '<tr><td>' + esc(m.month) + '</td><td class="num">' + m.sets + '</td><td class="num">' + m.bottles + '</td><td class="num">' + yen(m.value_yen) + '</td></tr>';
+          }).join("") + '</tbody></table>';
+    }
+    if(DATA.sold.length){
+      html += '<div class="grp">売却履歴</div>'
+        + DATA.sold.map(function(x){
+            return '<div class="bdRow"><div class="b">' + esc(x.title) + '<div class="note">' + esc(x.sold_date) + ' ／ 出品 ' + yen(x.listed_price_yen) + '</div></div><div class="q">' + yen(x.sold_price_yen) + '</div></div>';
+          }).join("");
+    } else {
+      html += '<div class="grp">売却履歴</div><div class="okBig">📝 まだ売却実績はありません。set01 / set02 の成約後にここへ反映されます。</div>';
+    }
+    html += '</div>';
+
+    var st = DATA.pricing.strategy || {};
+    html += '<div class="panel"><h2>🏷️ 値付けルール</h2>'
+      + '<p class="lead">' + esc(st.name || "ディスカウント店1割引ルール") + '<br>'
+      + 'コンビニ定価 × ' + (st.discount_store_ratio_of_cvs || 0.774) + '（ディスカウント店目安）の 1割引 ＝ <b>コンビニ定価の約 '
+      + Math.round((st.effective_ratio_of_cvs || 0.697) * 100) + '%</b> で出品し、反応を見て調整。</p>';
+    var cr = DATA.pricing.category_rules || {};
+    Object.keys(cr).forEach(function(k){
+      var r = cr[k];
+      var floors = [];
+      if(r.min_unit_price_350ml) floors.push("350ml ¥" + r.min_unit_price_350ml + "〜");
+      if(r.min_unit_price_500ml) floors.push("500ml ¥" + r.min_unit_price_500ml + "〜");
+      html += '<div class="kv"><span class="k">' + esc(r.label) + '</span><span class="v">定価の'
+        + Math.round(r.ratio_range_of_cvs[0]*100) + '〜' + Math.round(r.ratio_range_of_cvs[1]*100) + '%</span></div>'
+        + (floors.length ? '<div class="note" style="margin:-4px 0 6px">下限目安：' + floors.join(" ／ ") + '</div>' : '');
+    });
+    html += '</div>';
+
+    html += '<div class="panel"><h2>📊 北九州の相場下限</h2>'
+      + '<p class="lead">地域の実売・成約価格をもとにした最低ライン（' + esc(DATA.pricing.price_basis || "") + '）。これを下回らないように値付け。</p>';
+    var groups = {};
+    DATA.benchmarks.forEach(function(b){ (groups[b.group] = groups[b.group] || []).push(b); });
+    Object.keys(groups).forEach(function(g){
+      html += '<div class="grp">' + esc(g) + '</div><table><thead><tr><th>銘柄</th><th class="num">定価</th><th class="num">DS</th><th class="num">下限/本</th><th class="num">24本</th></tr></thead><tbody>'
+        + groups[g].map(function(b){
+            return '<tr><td>' + esc(b.brand) + '<div class="note" style="margin-top:2px">→ ' + esc(b.applies) + '</div></td>'
+              + '<td class="num">¥' + b.cvs + '</td><td class="num">¥' + b.discount + '</td>'
+              + '<td class="num floor">¥' + b.floor + '</td><td class="num">¥' + b.per24.toLocaleString("ja-JP") + '</td></tr>';
+          }).join("") + '</tbody></table>';
+    });
+    html += '</div>';
+
+    $("#salesBody").innerHTML = html;
+  }
+
+  /* ---------- タブ ---------- */
+  function switchTab(name){
+    ["stock","listed","sales"].forEach(function(t){
+      $("#tab-" + t).hidden = (t !== name);
+      var btn = $('.tab[data-tab="' + t + '"]');
+      btn.setAttribute("aria-selected", t === name ? "true" : "false");
+    });
+    window.scrollTo(0, 0);
+  }
+  document.querySelectorAll(".tab").forEach(function(b){
+    b.addEventListener("click", function(){ switchTab(b.dataset.tab); });
+  });
+
+  $("#cats").addEventListener("click", function(e){
+    var b = e.target.closest(".chip"); if(!b) return;
+    state.cat = b.dataset.cat;
+    document.querySelectorAll(".chip").forEach(function(c){ c.setAttribute("aria-pressed", c === b ? "true" : "false"); });
+    renderStock();
+  });
+  var t = null;
+  $("#q").addEventListener("input", function(e){
+    clearTimeout(t);
+    t = setTimeout(function(){ state.q = e.target.value; renderStock(); }, 120);
+  });
+  $("#sort").addEventListener("change", function(e){ state.sort = e.target.value; renderStock(); });
+
+  /* ---------- 読み込み ---------- */
+  function boot(){
+    fetch("data.json?t=" + Date.now(), { cache: "no-store" })
+      .then(function(r){ if(!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+      .then(function(d){
+        DATA = d;
+        renderSummary(); renderChips(); renderStock(); renderSets(); renderSales();
+      })
+      .catch(function(err){
+        $("#stockList").innerHTML = '<div class="err">データを読み込めませんでした（' + esc(err.message) + '）。<br>通信環境を確認して再読み込みしてください。<br><button class="retry" onclick="location.reload()">再読み込み</button></div>';
+        $("#setList").innerHTML = ""; $("#salesBody").innerHTML = "";
+        $("#updated").textContent = "読み込みエラー";
+      });
+  }
+  if("serviceWorker" in navigator){
+    window.addEventListener("load", function(){ navigator.serviceWorker.register("sw.js").catch(function(){}); });
+  }
+  boot();
+})();
+</script>
+</body>
+</html>

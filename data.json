@@ -1,0 +1,572 @@
+{
+ "generated_at": "2026-12-01T22:30+09:00",
+ "summary": {
+  "total_bottles": 161,
+  "stock_bottles": 106,
+  "listed_sets": 2,
+  "listed_bottles": 55,
+  "listed_value_yen": 8460,
+  "sold_sets": 0,
+  "sold_bottles": 0,
+  "sold_value_yen": 0
+ },
+ "categories": {
+  "beer": "生ビール・プレミアム",
+  "happoshu": "発泡酒・新ジャンル",
+  "chuhai": "チューハイ・ハイボール"
+ },
+ "inventory": [
+  {
+   "id": 18,
+   "brand": "アサヒ 贅沢搾りプレミアム マスカット",
+   "volume_ml": 350,
+   "quantity": 1,
+   "expiry": "2027-02",
+   "status": "stock",
+   "bundle_id": "",
+   "note": "",
+   "category": "chuhai",
+   "min_price_yen": 100
+  },
+  {
+   "id": 15,
+   "brand": "キリン 淡麗グリーンラベル",
+   "volume_ml": 350,
+   "quantity": 6,
+   "expiry": "2027-02",
+   "status": "stock",
+   "bundle_id": "",
+   "note": "",
+   "category": "happoshu",
+   "min_price_yen": 100
+  },
+  {
+   "id": 19,
+   "brand": "アサヒ 贅沢搾りプレミアム みかんテイスト",
+   "volume_ml": 350,
+   "quantity": 1,
+   "expiry": "2027-03",
+   "status": "stock",
+   "bundle_id": "",
+   "note": "",
+   "category": "chuhai",
+   "min_price_yen": 100
+  },
+  {
+   "id": 24,
+   "brand": "キリン 一番搾り 糖質0",
+   "volume_ml": 350,
+   "quantity": 6,
+   "expiry": "2027-03",
+   "status": "stock",
+   "bundle_id": "",
+   "note": "",
+   "category": "beer",
+   "min_price_yen": 150
+  },
+  {
+   "id": 16,
+   "brand": "サントリー ザ・プレミアム・モルツ",
+   "volume_ml": 350,
+   "quantity": 4,
+   "expiry": "2027-03",
+   "status": "stock",
+   "bundle_id": "",
+   "note": "",
+   "category": "beer",
+   "min_price_yen": 150
+  },
+  {
+   "id": 17,
+   "brand": "サントリー ザ・プレミアム・モルツ〈時の誘惑〉",
+   "volume_ml": 350,
+   "quantity": 2,
+   "expiry": "2027-03",
+   "status": "stock",
+   "bundle_id": "",
+   "note": "限定醸造",
+   "category": "beer",
+   "min_price_yen": 150
+  },
+  {
+   "id": 10,
+   "brand": "キリンビール 晴れ風",
+   "volume_ml": 350,
+   "quantity": 4,
+   "expiry": "2027-04",
+   "status": "stock",
+   "bundle_id": "",
+   "note": "",
+   "category": "beer",
+   "min_price_yen": 150
+  },
+  {
+   "id": 35,
+   "brand": "サントリー生ビール",
+   "volume_ml": 350,
+   "quantity": 1,
+   "expiry": "2027-04",
+   "status": "stock",
+   "bundle_id": "",
+   "note": "",
+   "category": "beer",
+   "min_price_yen": 150
+  },
+  {
+   "id": 13,
+   "brand": "ブラックニッカ クリアハイボール",
+   "volume_ml": 350,
+   "quantity": 2,
+   "expiry": "2027-04",
+   "status": "stock",
+   "bundle_id": "",
+   "note": "",
+   "category": "chuhai",
+   "min_price_yen": 100
+  },
+  {
+   "id": 11,
+   "brand": "キリン グッドエール",
+   "volume_ml": 350,
+   "quantity": 3,
+   "expiry": "2027-05",
+   "status": "stock",
+   "bundle_id": "",
+   "note": "",
+   "category": "beer",
+   "min_price_yen": 150
+  },
+  {
+   "id": 30,
+   "brand": "キリン 本麒麟",
+   "volume_ml": 350,
+   "quantity": 3,
+   "expiry": "2027-05",
+   "status": "stock",
+   "bundle_id": "",
+   "note": "",
+   "category": "happoshu",
+   "min_price_yen": 100
+  },
+  {
+   "id": 33,
+   "brand": "キリン 本麒麟",
+   "volume_ml": 350,
+   "quantity": 4,
+   "expiry": "2027-05",
+   "status": "stock",
+   "bundle_id": "",
+   "note": "追加分",
+   "category": "happoshu",
+   "min_price_yen": 100
+  },
+  {
+   "id": 27,
+   "brand": "サントリー 金麦〈ザ・ラガー〉",
+   "volume_ml": 350,
+   "quantity": 2,
+   "expiry": "2027-05",
+   "status": "stock",
+   "bundle_id": "",
+   "note": "",
+   "category": "happoshu",
+   "min_price_yen": 100
+  },
+  {
+   "id": 31,
+   "brand": "アサヒ クリアアサヒ",
+   "volume_ml": 350,
+   "quantity": 23,
+   "expiry": "2027-06",
+   "status": "stock",
+   "bundle_id": "",
+   "note": "",
+   "category": "happoshu",
+   "min_price_yen": 100
+  },
+  {
+   "id": 34,
+   "brand": "アサヒ ザ・ビタリスト エクストラビター",
+   "volume_ml": 350,
+   "quantity": 4,
+   "expiry": "2027-06",
+   "status": "stock",
+   "bundle_id": "",
+   "note": "限定醸造",
+   "category": "happoshu",
+   "min_price_yen": 100
+  },
+  {
+   "id": 23,
+   "brand": "アサヒスーパードライ ドライクリスタル",
+   "volume_ml": 350,
+   "quantity": 7,
+   "expiry": "2027-06",
+   "status": "stock",
+   "bundle_id": "",
+   "note": "",
+   "category": "beer",
+   "min_price_yen": 150
+  },
+  {
+   "id": 22,
+   "brand": "キリン 一番搾り",
+   "volume_ml": 350,
+   "quantity": 7,
+   "expiry": "2027-06",
+   "status": "stock",
+   "bundle_id": "",
+   "note": "",
+   "category": "beer",
+   "min_price_yen": 150
+  },
+  {
+   "id": 32,
+   "brand": "サントリー こだわり酒場のタコハイ",
+   "volume_ml": 350,
+   "quantity": 1,
+   "expiry": "2027-07",
+   "status": "stock",
+   "bundle_id": "",
+   "note": "",
+   "category": "chuhai",
+   "min_price_yen": 100
+  },
+  {
+   "id": 4,
+   "brand": "サントリー 翠ジンソーダ",
+   "volume_ml": 350,
+   "quantity": 8,
+   "expiry": "2027-07",
+   "status": "stock",
+   "bundle_id": "",
+   "note": "",
+   "category": "chuhai",
+   "min_price_yen": 100
+  },
+  {
+   "id": 28,
+   "brand": "サントリー THE DRY グリーンレモン",
+   "volume_ml": 350,
+   "quantity": 4,
+   "expiry": "2027-08",
+   "status": "stock",
+   "bundle_id": "",
+   "note": "",
+   "category": "chuhai",
+   "min_price_yen": 100
+  },
+  {
+   "id": 29,
+   "brand": "サントリー THE DRY グレープフルーツ",
+   "volume_ml": 350,
+   "quantity": 3,
+   "expiry": "2027-08",
+   "status": "stock",
+   "bundle_id": "",
+   "note": "",
+   "category": "chuhai",
+   "min_price_yen": 100
+  },
+  {
+   "id": 36,
+   "brand": "サントリー 茉莉花〈ジャスミン茶割・JJ〉",
+   "volume_ml": 335,
+   "quantity": 5,
+   "expiry": "2027-08",
+   "status": "stock",
+   "bundle_id": "",
+   "note": "",
+   "category": "chuhai",
+   "min_price_yen": null
+  },
+  {
+   "id": 20,
+   "brand": "サントリー 夕どき角ハイボール",
+   "volume_ml": 350,
+   "quantity": 1,
+   "expiry": "2027-09",
+   "status": "stock",
+   "bundle_id": "",
+   "note": "",
+   "category": "chuhai",
+   "min_price_yen": 100
+  },
+  {
+   "id": 26,
+   "brand": "サントリー 夕どき角ハイボール",
+   "volume_ml": 350,
+   "quantity": 4,
+   "expiry": "2027-11",
+   "status": "stock",
+   "bundle_id": "",
+   "note": "",
+   "category": "chuhai",
+   "min_price_yen": 100
+  }
+ ],
+ "bundles": [
+  {
+   "id": "set01",
+   "title": "【新品31本】1本128円！生ビール・酎ハイ詰め合わせ（マルエフ・晴れ風入り）",
+   "price_yen": 3980,
+   "bottles": 31,
+   "per_bottle_yen": 128,
+   "url": "https://jmty.jp/s/fukuoka/sale-adl/article-1tl8da",
+   "note": "出品中（12/1再投稿・3980円・ジャンルビール設定済・下限目安3",
+   "items": [
+    {
+     "brand": "アサヒ ゴールド",
+     "volume_ml": 350,
+     "quantity": 7,
+     "expiry": "2026-12",
+     "note": "「新」デザイン・賞味期限近い・第1弾31本セット",
+     "category": "happoshu"
+    },
+    {
+     "brand": "キリン のどごし〈生〉",
+     "volume_ml": 350,
+     "quantity": 6,
+     "expiry": "2026-12",
+     "note": "賞味期限近い・第1弾31本セット",
+     "category": "happoshu"
+    },
+    {
+     "brand": "サントリー -196 無糖 ダブルレモン",
+     "volume_ml": 350,
+     "quantity": 5,
+     "expiry": "2026-12",
+     "note": "賞味期限近い・第1弾31本セット",
+     "category": "chuhai"
+    },
+    {
+     "brand": "アサヒ生ビール マルエフ",
+     "volume_ml": 350,
+     "quantity": 6,
+     "expiry": "2027-01",
+     "note": "第1弾31本セット",
+     "category": "beer"
+    },
+    {
+     "brand": "キリンビール 晴れ風",
+     "volume_ml": 350,
+     "quantity": 7,
+     "expiry": "2027-01",
+     "note": "第1弾31本セット",
+     "category": "beer"
+    }
+   ]
+  },
+  {
+   "id": "set02",
+   "title": "【新品24本】全部500ml！1本187円 プレモル・サントリー生・タコハイ詰め合わせ",
+   "price_yen": 4480,
+   "bottles": 24,
+   "per_bottle_yen": 187,
+   "url": "https://jmty.jp/s/fukuoka/sale-adl/article-1tlv9w",
+   "note": "出品中（12/1 21:38投稿・4480円・ジャンルビール設定済・残り在庫106本）",
+   "items": [
+    {
+     "brand": "アサヒ ゴールド",
+     "volume_ml": 500,
+     "quantity": 1,
+     "expiry": "2027-01",
+     "note": "第2弾24本セット",
+     "category": "happoshu"
+    },
+    {
+     "brand": "アサヒ ゴールド",
+     "volume_ml": 500,
+     "quantity": 2,
+     "expiry": "2027-01",
+     "note": "「新」デザイン・第2弾24本セット",
+     "category": "happoshu"
+    },
+    {
+     "brand": "サントリー生ビール",
+     "volume_ml": 500,
+     "quantity": 6,
+     "expiry": "2027-01",
+     "note": "第2弾24本セット",
+     "category": "beer"
+    },
+    {
+     "brand": "サントリー ザ・プレミアム・モルツ",
+     "volume_ml": 500,
+     "quantity": 3,
+     "expiry": "2027-04",
+     "note": "第2弾24本セット",
+     "category": "beer"
+    },
+    {
+     "brand": "サントリー ザ・プレミアム・モルツ〈夕映香るエール〉",
+     "volume_ml": 500,
+     "quantity": 4,
+     "expiry": "2027-04",
+     "note": "限定醸造・第2弾24本セット",
+     "category": "beer"
+    },
+    {
+     "brand": "ブラックニッカ クリアハイボール",
+     "volume_ml": 500,
+     "quantity": 1,
+     "expiry": "2027-04",
+     "note": "第2弾24本セット",
+     "category": "chuhai"
+    },
+    {
+     "brand": "サントリー こだわり酒場のタコハイ",
+     "volume_ml": 500,
+     "quantity": 7,
+     "expiry": "2027-07",
+     "note": "第2弾24本セット",
+     "category": "chuhai"
+    }
+   ]
+  }
+ ],
+ "sold": [],
+ "monthly": [],
+ "pricing": {
+  "strategy": {
+   "name": "ディスカウント店1割引ルール（強気ライン）",
+   "discount_store_ratio_of_cvs": 0.774,
+   "target_ratio_of_discount_store": 0.9,
+   "effective_ratio_of_cvs": 0.697,
+   "note": "まずはコンビニ定価×約0.774（ディスカウント店目安）の1割引（コンビニ定価の約70%）で出品し、反応を見て調整する"
+  },
+  "category_rules": {
+   "craft_or_regular_beer": {
+    "label": "生ビール・プレミアムビール（350ml/500ml）",
+    "ratio_range_of_cvs": [
+     0.55,
+     0.64
+    ],
+    "default_ratio_of_cvs": 0.6,
+    "min_unit_price_350ml": 150,
+    "min_unit_price_500ml": 204
+   },
+   "light_beer": {
+    "label": "糖質オフ・ライト系生ビール（例：ドライクリスタル）",
+    "ratio_range_of_cvs": [
+     0.58,
+     0.6
+    ],
+    "default_ratio_of_cvs": 0.59,
+    "min_unit_price_350ml": 133
+   },
+   "chuhai_highball_new_genre": {
+    "label": "チューハイ・ハイボール・新ジャンル（350ml/500ml）",
+    "ratio_range_of_cvs": [
+     0.42,
+     0.52
+    ],
+    "default_ratio_of_cvs": 0.5,
+    "min_unit_price_350ml": 100,
+    "min_unit_price_500ml": 125
+   }
+  },
+  "price_basis": "2026年10月酒税改正後のコンビニ税込価格ベース"
+ },
+ "benchmarks": [
+  {
+   "group": "350ml 生ビール・プレミアム",
+   "brand": "サントリー プレミアムモルツ",
+   "cvs": 279,
+   "discount": 196,
+   "floor": 154,
+   "per24": 3700,
+   "applies": "プレモル350ml / 時の誘惑"
+  },
+  {
+   "group": "350ml 生ビール・プレミアム",
+   "brand": "キリン グッドエール",
+   "cvs": 253,
+   "discount": 196,
+   "floor": 150,
+   "per24": 3600,
+   "applies": "グッドエール350ml"
+  },
+  {
+   "group": "350ml 生ビール・プレミアム",
+   "brand": "キリン 一番搾り",
+   "cvs": 235,
+   "discount": 185,
+   "floor": 150,
+   "per24": 3600,
+   "applies": "一番搾り / 糖質0 / マルエフ / 晴れ風"
+  },
+  {
+   "group": "350ml 生ビール・プレミアム",
+   "brand": "アサヒ スーパードライクリスタル",
+   "cvs": 227,
+   "discount": 170,
+   "floor": 133,
+   "per24": 3200,
+   "applies": "ドライクリスタル350ml"
+  },
+  {
+   "group": "350ml チューハイ・ハイボール・新ジャンル",
+   "brand": "サントリー 角ハイボール〈夕どき〉",
+   "cvs": 253,
+   "discount": 206,
+   "floor": 108,
+   "per24": 2600,
+   "applies": "夕どき角ハイボール350ml"
+  },
+  {
+   "group": "350ml チューハイ・ハイボール・新ジャンル",
+   "brand": "サントリー ジムビームソーダ",
+   "cvs": 201,
+   "discount": 173,
+   "floor": 104,
+   "per24": 2500,
+   "applies": "ブラックニッカ クリアハイボール350ml目安"
+  },
+  {
+   "group": "350ml チューハイ・ハイボール・新ジャンル",
+   "brand": "サントリー 翠 ジンソーダ",
+   "cvs": 207,
+   "discount": 173,
+   "floor": 100,
+   "per24": 2400,
+   "applies": "翠ジンソーダ350ml"
+  },
+  {
+   "group": "350ml チューハイ・ハイボール・新ジャンル",
+   "brand": "サントリー THE DRY グリーンレモン",
+   "cvs": 196,
+   "discount": 151,
+   "floor": 100,
+   "per24": 2400,
+   "applies": "THE DRY / タコハイ / 贅沢搾り / -196 / 新ジャンル系"
+  },
+  {
+   "group": "500ml",
+   "brand": "サントリー プレミアムモルツ 500ml",
+   "cvs": 367,
+   "discount": 265,
+   "floor": 204,
+   "per24": 4900,
+   "applies": "プレモル500ml / 夕映香るエール500ml"
+  },
+  {
+   "group": "500ml",
+   "brand": "サントリー THE DRY グリーンレモン 500ml",
+   "cvs": 268,
+   "discount": 203,
+   "floor": 133,
+   "per24": 3200,
+   "applies": "500ml チューハイ（タコハイ・ハイボール）"
+  },
+  {
+   "group": "500ml",
+   "brand": "サッポロ 男梅 500ml",
+   "cvs": 295,
+   "discount": 218,
+   "floor": 125,
+   "per24": 3000,
+   "applies": "500ml サワー下限目安"
+  }
+ ]
+}

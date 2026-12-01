@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="お酒在庫">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e9a63c"/>
+      <stop offset="1" stop-color="#b4650f"/>
+    </linearGradient>
+    <linearGradient id="beer" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd77a"/>
+      <stop offset="1" stop-color="#f0a92c"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <path d="M150 176h196l-18 244a20 20 0 0 1-20 18H188a20 20 0 0 1-20-18z" fill="#fff8ea"/>
+  <path d="M166 246h164l-14 172a12 12 0 0 1-12 11H192a12 12 0 0 1-12-11z" fill="url(#beer)"/>
+  <path d="M150 176h196l-4 44H154z" fill="#fffdf7"/>
+  <circle cx="196" cy="158" r="30" fill="#fffdf7"/>
+  <circle cx="244" cy="146" r="36" fill="#fffdf7"/>
+  <circle cx="296" cy="156" r="32" fill="#fffdf7"/>
+  <circle cx="330" cy="176" r="22" fill="#fffdf7"/>
+  <circle cx="168" cy="184" r="22" fill="#fffdf7"/>
+  <path d="M372 236h22a34 34 0 0 1 0 68h-16" fill="none" stroke="#fff8ea" stroke-width="20" stroke-linecap="round"/>
+  <circle cx="222" cy="300" r="13" fill="#fff8ea" opacity=".9"/>
+  <circle cx="266" cy="348" r="9" fill="#fff8ea" opacity=".75"/>
+  <circle cx="232" cy="384" r="7" fill="#fff8ea" opacity=".6"/>
+</svg>
