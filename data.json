@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-01T23:04+09:00",
+ "generated_at": "2026-12-02T01:40+09:00",
  "summary": {
-  "total_bottles": 161,
-  "stock_bottles": 106,
+  "total_bottles": 164,
+  "stock_bottles": 109,
   "listed_sets": 2,
   "listed_bottles": 55,
   "listed_value_yen": 8460,
@@ -193,6 +193,18 @@
    "status": "stock",
    "bundle_id": "",
    "note": "限定醸造",
+   "category": "happoshu",
+   "min_price_yen": 100
+  },
+  {
+   "id": 37,
+   "brand": "アサヒ ザ・ビタリスト エクストラビター",
+   "volume_ml": 350,
+   "quantity": 3,
+   "expiry": "2027-06",
+   "status": "stock",
+   "bundle_id": "",
+   "note": "限定醸造・セブン引換分",
    "category": "happoshu",
    "min_price_yen": 100
   },
