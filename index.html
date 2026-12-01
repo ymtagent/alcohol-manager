@@ -331,7 +331,7 @@
         + '<h2 class="setTitle">' + esc(b.title) + '</h2>'
         + '<div class="setMeta"><span class="tag vol">' + b.bottles + '本</span>'
         +   '<span class="tag">1本 ' + yen(b.per_bottle_yen) + '</span></div>'
-        +   (b.note ? '<div class="note" style="margin-top:8px">' + esc(b.note) + '</div>' : '')
+        +   (b.note ? '<div class="note" style="margin-top:8px">出品メモ：' + esc(b.note) + '</div>' : '')
         + '<div class="breakdown"><h3>内訳（' + b.items.length + '銘柄）</h3>' + items + '</div>'
         + (b.url ? '<a class="btn" href="' + esc(b.url) + '" target="_blank" rel="noopener">ジモティーの出品ページを開く ↗</a>' : '')
         + '</article>';
