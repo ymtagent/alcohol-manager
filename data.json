@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-02T01:40+09:00",
+ "generated_at": "2026-12-03T01:06+09:00",
  "summary": {
-  "total_bottles": 164,
-  "stock_bottles": 109,
+  "total_bottles": 168,
+  "stock_bottles": 113,
   "listed_sets": 2,
   "listed_bottles": 55,
   "listed_value_yen": 8460,
@@ -229,6 +229,18 @@
    "status": "stock",
    "bundle_id": "",
    "note": "",
+   "category": "beer",
+   "min_price_yen": 150
+  },
+  {
+   "id": 38,
+   "brand": "キリンビール 晴れ風",
+   "volume_ml": 350,
+   "quantity": 4,
+   "expiry": "2027-06",
+   "status": "stock",
+   "bundle_id": "",
+   "note": "セブン引換分",
    "category": "beer",
    "min_price_yen": 150
   },
