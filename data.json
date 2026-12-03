@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-03T01:06+09:00",
+ "generated_at": "2026-12-03T21:19+09:00",
  "summary": {
   "total_bottles": 168,
-  "stock_bottles": 113,
-  "listed_sets": 2,
-  "listed_bottles": 55,
-  "listed_value_yen": 8460,
+  "stock_bottles": 93,
+  "listed_sets": 3,
+  "listed_bottles": 75,
+  "listed_value_yen": 11440,
   "sold_sets": 8,
   "sold_bottles": 208,
   "sold_value_yen": 14080
@@ -16,78 +16,6 @@
   "chuhai": "チューハイ・ハイボール"
  },
  "inventory": [
-  {
-   "id": 18,
-   "brand": "アサヒ 贅沢搾りプレミアム マスカット",
-   "volume_ml": 350,
-   "quantity": 1,
-   "expiry": "2027-02",
-   "status": "stock",
-   "bundle_id": "",
-   "note": "",
-   "category": "chuhai",
-   "min_price_yen": 100
-  },
-  {
-   "id": 15,
-   "brand": "キリン 淡麗グリーンラベル",
-   "volume_ml": 350,
-   "quantity": 6,
-   "expiry": "2027-02",
-   "status": "stock",
-   "bundle_id": "",
-   "note": "",
-   "category": "happoshu",
-   "min_price_yen": 100
-  },
-  {
-   "id": 19,
-   "brand": "アサヒ 贅沢搾りプレミアム みかんテイスト",
-   "volume_ml": 350,
-   "quantity": 1,
-   "expiry": "2027-03",
-   "status": "stock",
-   "bundle_id": "",
-   "note": "",
-   "category": "chuhai",
-   "min_price_yen": 100
-  },
-  {
-   "id": 24,
-   "brand": "キリン 一番搾り 糖質0",
-   "volume_ml": 350,
-   "quantity": 6,
-   "expiry": "2027-03",
-   "status": "stock",
-   "bundle_id": "",
-   "note": "",
-   "category": "beer",
-   "min_price_yen": 150
-  },
-  {
-   "id": 16,
-   "brand": "サントリー ザ・プレミアム・モルツ",
-   "volume_ml": 350,
-   "quantity": 4,
-   "expiry": "2027-03",
-   "status": "stock",
-   "bundle_id": "",
-   "note": "",
-   "category": "beer",
-   "min_price_yen": 150
-  },
-  {
-   "id": 17,
-   "brand": "サントリー ザ・プレミアム・モルツ〈時の誘惑〉",
-   "volume_ml": 350,
-   "quantity": 2,
-   "expiry": "2027-03",
-   "status": "stock",
-   "bundle_id": "",
-   "note": "限定醸造",
-   "category": "beer",
-   "min_price_yen": 150
-  },
   {
    "id": 10,
    "brand": "キリンビール 晴れ風",
@@ -517,6 +445,65 @@
      "expiry": "2027-07",
      "note": "第2弾24本セット",
      "category": "chuhai"
+    }
+   ]
+  },
+  {
+   "id": "set03",
+   "title": "【20本 2,980円】プレモル・一番搾り等！1本149円 詰め合わせ",
+   "price_yen": 2980,
+   "bottles": 20,
+   "per_bottle_yen": 149,
+   "url": "https://jmty.jp/s/fukuoka/sale-adl/article-1tnf4m",
+   "note": "出品中（12/3 21:18投稿・2980円・ジャンルビール設定済）",
+   "items": [
+    {
+     "brand": "アサヒ 贅沢搾りプレミアム マスカット",
+     "volume_ml": 350,
+     "quantity": 1,
+     "expiry": "2027-02",
+     "note": "第3弾20本セット",
+     "category": "chuhai"
+    },
+    {
+     "brand": "キリン 淡麗グリーンラベル",
+     "volume_ml": 350,
+     "quantity": 6,
+     "expiry": "2027-02",
+     "note": "第3弾20本セット",
+     "category": "happoshu"
+    },
+    {
+     "brand": "アサヒ 贅沢搾りプレミアム みかんテイスト",
+     "volume_ml": 350,
+     "quantity": 1,
+     "expiry": "2027-03",
+     "note": "第3弾20本セット",
+     "category": "chuhai"
+    },
+    {
+     "brand": "キリン 一番搾り 糖質0",
+     "volume_ml": 350,
+     "quantity": 6,
+     "expiry": "2027-03",
+     "note": "第3弾20本セット",
+     "category": "beer"
+    },
+    {
+     "brand": "サントリー ザ・プレミアム・モルツ",
+     "volume_ml": 350,
+     "quantity": 4,
+     "expiry": "2027-03",
+     "note": "第3弾20本セット",
+     "category": "beer"
+    },
+    {
+     "brand": "サントリー ザ・プレミアム・モルツ〈時の誘惑〉",
+     "volume_ml": 350,
+     "quantity": 2,
+     "expiry": "2027-03",
+     "note": "限定醸造・第3弾20本セット",
+     "category": "beer"
     }
    ]
   }
