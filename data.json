@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T00:13+09:00",
+ "generated_at": "2026-12-05T01:02+09:00",
  "summary": {
   "total_bottles": 168,
   "stock_bottles": 77,
@@ -25,8 +25,8 @@
    "status": "stock",
    "bundle_id": "",
    "note": "生ビール刷新後",
-   "category": "happoshu",
-   "min_price_yen": 100
+   "category": "beer",
+   "min_price_yen": 120
   },
   {
    "id": 31,
@@ -37,8 +37,8 @@
    "status": "stock",
    "bundle_id": "",
    "note": "新・生ビール缶",
-   "category": "happoshu",
-   "min_price_yen": 100
+   "category": "beer",
+   "min_price_yen": 120
   },
   {
    "id": 34,
@@ -49,8 +49,8 @@
    "status": "stock",
    "bundle_id": "",
    "note": "限定醸造",
-   "category": "happoshu",
-   "min_price_yen": 100
+   "category": "beer",
+   "min_price_yen": 150
   },
   {
    "id": 37,
@@ -61,8 +61,8 @@
    "status": "stock",
    "bundle_id": "",
    "note": "限定醸造・セブン引換分",
-   "category": "happoshu",
-   "min_price_yen": 100
+   "category": "beer",
+   "min_price_yen": 150
   },
   {
    "id": 23,
@@ -74,7 +74,7 @@
    "bundle_id": "",
    "note": "",
    "category": "beer",
-   "min_price_yen": 150
+   "min_price_yen": 133
   },
   {
    "id": 22,
@@ -482,7 +482,7 @@
      "quantity": 4,
      "expiry": "2027-05",
      "note": "追加分・第4弾16本セット",
-     "category": "happoshu"
+     "category": "beer"
     },
     {
      "brand": "サントリー 金麦〈ザ・ラガー〉",
@@ -490,7 +490,7 @@
      "quantity": 2,
      "expiry": "2027-05",
      "note": "第4弾16本セット",
-     "category": "happoshu"
+     "category": "beer"
     }
    ]
   }
@@ -695,6 +695,15 @@
    "floor": 133,
    "per24": 3200,
    "applies": "ドライクリスタル350ml"
+  },
+  {
+   "group": "350ml 生ビール・プレミアム",
+   "brand": "エコノミー生ビール（クリアアサヒ〈生〉・本麒麟・金麦等）",
+   "cvs": 205,
+   "discount": 162,
+   "floor": 120,
+   "per24": 2880,
+   "applies": "クリアアサヒ〈生〉 / 本麒麟 / 金麦〈ザ・ラガー〉"
   },
   {
    "group": "350ml チューハイ・ハイボール・新ジャンル",
