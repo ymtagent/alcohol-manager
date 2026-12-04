@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T19:32+09:00",
+ "generated_at": "2026-12-05T00:13+09:00",
  "summary": {
   "total_bottles": 168,
   "stock_bottles": 77,
@@ -24,19 +24,19 @@
    "expiry": "2027-05",
    "status": "stock",
    "bundle_id": "",
-   "note": "",
+   "note": "生ビール刷新後",
    "category": "happoshu",
    "min_price_yen": 100
   },
   {
    "id": 31,
-   "brand": "アサヒ クリアアサヒ",
+   "brand": "アサヒ クリアアサヒ〈生〉",
    "volume_ml": 350,
    "quantity": 23,
    "expiry": "2027-06",
    "status": "stock",
    "bundle_id": "",
-   "note": "",
+   "note": "新・生ビール缶",
    "category": "happoshu",
    "min_price_yen": 100
   },
@@ -636,6 +636,15 @@
     ],
     "default_ratio_of_cvs": 0.59,
     "min_unit_price_350ml": 133
+   },
+   "economy_beer": {
+    "label": "エコノミー生ビール（酒税一本化後の刷新組：クリアアサヒ〈生〉・本麒麟・金麦など）",
+    "ratio_range_of_cvs": [
+     0.58,
+     0.64
+    ],
+    "default_ratio_of_cvs": 0.6,
+    "min_unit_price_350ml": 120
    },
    "chuhai_highball_new_genre": {
     "label": "チューハイ・ハイボール・新ジャンル（350ml/500ml）",
