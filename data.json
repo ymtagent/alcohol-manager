@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T01:02+09:00",
+ "generated_at": "2026-12-05T01:05+09:00",
  "summary": {
   "total_bottles": 168,
   "stock_bottles": 77,
@@ -158,7 +158,7 @@
    "bundle_id": "",
    "note": "",
    "category": "chuhai",
-   "min_price_yen": null
+   "min_price_yen": 100
   },
   {
    "id": 20,
