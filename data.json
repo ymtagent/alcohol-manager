@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-06T22:19+09:00",
+ "generated_at": "2026-12-06T23:54+09:00",
  "summary": {
   "total_bottles": 168,
   "stock_bottles": 77,
   "listed_sets": 4,
   "listed_bottles": 91,
-  "listed_value_yen": 13240,
+  "listed_value_yen": 12960,
   "sold_sets": 8,
   "sold_bottles": 208,
   "sold_value_yen": 14080
@@ -319,12 +319,12 @@
   },
   {
    "id": "set02",
-   "title": "【新品24本】全部500ml！1本187円 プレモル・サントリー生・タコハイ詰め合わせ",
-   "price_yen": 4480,
+   "title": "【新品24本】全部500ml！1本175円 プレモル・サントリー生・タコハイ詰め合わせ",
+   "price_yen": 4200,
    "bottles": 24,
-   "per_bottle_yen": 187,
+   "per_bottle_yen": 175,
    "url": "https://jmty.jp/s/fukuoka/sale-adl/article-1tlv9w",
-   "note": "出品中（12/1 21:38投稿・4480円・ジャンルビール設定済・残り在庫106本）",
+   "note": "出品中（12/6 23:54値下げ・4200円・ジャンルビール設定済）",
    "items": [
     {
      "brand": "アサヒ ゴールド",
