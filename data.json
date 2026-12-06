@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-05T01:05+09:00",
+ "generated_at": "2026-12-06T22:19+09:00",
  "summary": {
   "total_bottles": 168,
   "stock_bottles": 77,
   "listed_sets": 4,
   "listed_bottles": 91,
-  "listed_value_yen": 13420,
+  "listed_value_yen": 13240,
   "sold_sets": 8,
   "sold_bottles": 208,
   "sold_value_yen": 14080
@@ -268,12 +268,12 @@
   },
   {
    "id": "set01",
-   "title": "【新品31本】1本128円！生ビール・酎ハイ詰め合わせ（マルエフ・晴れ風入り）",
-   "price_yen": 3980,
+   "title": "【新品31本】1本123円！生ビール・酎ハイ詰め合わせ（マルエフ・晴れ風入り）",
+   "price_yen": 3800,
    "bottles": 31,
-   "per_bottle_yen": 128,
-   "url": "https://jmty.jp/s/fukuoka/sale-adl/article-1tl8da",
-   "note": "出品中（12/1再投稿・3980円・ジャンルビール設定済・下限目安3,800円）",
+   "per_bottle_yen": 123,
+   "url": "https://jmty.jp/s/fukuoka/sale-adl/article-1tq4ic",
+   "note": "出品中（12/6 22:19再投稿・3800円・ジャンルビール設定済）",
    "items": [
     {
      "brand": "アサヒ ゴールド",
