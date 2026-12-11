@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-11T20:32+09:00",
+ "generated_at": "2026-12-12T00:52+09:00",
  "summary": {
-  "total_bottles": 168,
-  "stock_bottles": 77,
+  "total_bottles": 177,
+  "stock_bottles": 86,
   "listed_sets": 4,
   "listed_bottles": 91,
   "listed_value_yen": 12780,
@@ -97,6 +97,30 @@
    "status": "stock",
    "bundle_id": "",
    "note": "セブン引換分",
+   "category": "beer",
+   "min_price_yen": 150
+  },
+  {
+   "id": 39,
+   "brand": "キリン グッドエール",
+   "volume_ml": 500,
+   "quantity": 2,
+   "expiry": "2027-07",
+   "status": "stock",
+   "bundle_id": "",
+   "note": "2026-12-11引き換え分・缶底で2027.07を確認",
+   "category": "beer",
+   "min_price_yen": 204
+  },
+  {
+   "id": 40,
+   "brand": "キリン グッドエール",
+   "volume_ml": 350,
+   "quantity": 7,
+   "expiry": "2027-07",
+   "status": "stock",
+   "bundle_id": "",
+   "note": "2026-12-11引き換え分・缶底で2027.07を確認",
    "category": "beer",
    "min_price_yen": 150
   },
