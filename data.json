@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-06T23:54+09:00",
+ "generated_at": "2026-12-11T20:29+09:00",
  "summary": {
   "total_bottles": 168,
   "stock_bottles": 77,
   "listed_sets": 4,
   "listed_bottles": 91,
-  "listed_value_yen": 12960,
+  "listed_value_yen": 12780,
   "sold_sets": 8,
   "sold_bottles": 208,
   "sold_value_yen": 14080
@@ -378,12 +378,12 @@
   },
   {
    "id": "set03",
-   "title": "【20本 2,980円】プレモル・一番搾り等！1本149円 詰め合わせ",
-   "price_yen": 2980,
+   "title": "【20本 2,800円】プレモル・一番搾り等！1本140円 詰め合わせ",
+   "price_yen": 2800,
    "bottles": 20,
-   "per_bottle_yen": 149,
+   "per_bottle_yen": 140,
    "url": "https://jmty.jp/s/fukuoka/sale-adl/article-1tnf4m",
-   "note": "出品中（12/3 21:18投稿・2980円・ジャンルビール設定済）",
+   "note": "出品中（12/3 21:18投稿・12/11 20:29 2800円へ値下げ・ジャンルビール設定済）",
    "items": [
     {
      "brand": "アサヒ 贅沢搾りプレミアム マスカット",
