@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-14T00:02+09:00",
+ "generated_at": "2026-12-15T00:56+09:00",
  "summary": {
-  "total_bottles": 177,
-  "stock_bottles": 86,
+  "total_bottles": 196,
+  "stock_bottles": 105,
   "listed_sets": 4,
   "listed_bottles": 91,
   "listed_value_yen": 12480,
@@ -16,6 +16,18 @@
   "chuhai": "チューハイ・ハイボール"
  },
  "inventory": [
+  {
+   "id": 44,
+   "brand": "キリン スプリングバレー豊潤ラガー496",
+   "volume_ml": 350,
+   "quantity": 1,
+   "expiry": "2027-05",
+   "status": "stock",
+   "bundle_id": "",
+   "note": "2026-12-14現物写真で登録・缶底で2027.05を確認",
+   "category": "beer",
+   "min_price_yen": 150
+  },
   {
    "id": 30,
    "brand": "キリン 本麒麟",
@@ -101,6 +113,18 @@
    "min_price_yen": 150
   },
   {
+   "id": 43,
+   "brand": "キリン のどごし〈生〉",
+   "volume_ml": 350,
+   "quantity": 7,
+   "expiry": "2027-07",
+   "status": "stock",
+   "bundle_id": "",
+   "note": "2026-12-14セブン引換分・缶底で2027.07を確認",
+   "category": "happoshu",
+   "min_price_yen": 100
+  },
+  {
    "id": 39,
    "brand": "キリン グッドエール",
    "volume_ml": 500,
@@ -121,6 +145,18 @@
    "status": "stock",
    "bundle_id": "",
    "note": "2026-12-11引き換え分・缶底で2027.07を確認",
+   "category": "beer",
+   "min_price_yen": 150
+  },
+  {
+   "id": 41,
+   "brand": "キリンビール 晴れ風",
+   "volume_ml": 350,
+   "quantity": 3,
+   "expiry": "2027-07",
+   "status": "stock",
+   "bundle_id": "",
+   "note": "2026-12-14セブン引換分・缶底で2027.07を確認",
    "category": "beer",
    "min_price_yen": 150
   },
@@ -197,6 +233,18 @@
    "min_price_yen": 100
   },
   {
+   "id": 45,
+   "brand": "サッポロ エーデルピルス",
+   "volume_ml": 350,
+   "quantity": 1,
+   "expiry": "2027-10",
+   "status": "stock",
+   "bundle_id": "",
+   "note": "2026-12-14現物写真で登録・缶底で2027.10を確認",
+   "category": "beer",
+   "min_price_yen": 150
+  },
+  {
    "id": 26,
    "brand": "サントリー 夕どき角ハイボール",
    "volume_ml": 350,
@@ -205,6 +253,18 @@
    "status": "stock",
    "bundle_id": "",
    "note": "",
+   "category": "chuhai",
+   "min_price_yen": 100
+  },
+  {
+   "id": 42,
+   "brand": "サントリー トリスハイボール",
+   "volume_ml": 350,
+   "quantity": 7,
+   "expiry": "2028-03",
+   "status": "stock",
+   "bundle_id": "",
+   "note": "2026-12-14セブン引換分・缶底で2028.03を確認",
    "category": "chuhai",
    "min_price_yen": 100
   }
