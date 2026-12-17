@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-15T00:56+09:00",
+ "generated_at": "2026-12-17T22:24+09:00",
  "summary": {
   "total_bottles": 196,
-  "stock_bottles": 105,
-  "listed_sets": 4,
-  "listed_bottles": 91,
-  "listed_value_yen": 12480,
+  "stock_bottles": 82,
+  "listed_sets": 5,
+  "listed_bottles": 114,
+  "listed_value_yen": 16360,
   "sold_sets": 8,
   "sold_bottles": 208,
   "sold_value_yen": 14080
@@ -16,18 +16,6 @@
   "chuhai": "チューハイ・ハイボール"
  },
  "inventory": [
-  {
-   "id": 44,
-   "brand": "キリン スプリングバレー豊潤ラガー496",
-   "volume_ml": 350,
-   "quantity": 1,
-   "expiry": "2027-05",
-   "status": "stock",
-   "bundle_id": "",
-   "note": "2026-12-14現物写真で登録・缶底で2027.05を確認",
-   "category": "beer",
-   "min_price_yen": 150
-  },
   {
    "id": 30,
    "brand": "キリン 本麒麟",
@@ -77,30 +65,6 @@
    "min_price_yen": 150
   },
   {
-   "id": 23,
-   "brand": "アサヒスーパードライ ドライクリスタル",
-   "volume_ml": 350,
-   "quantity": 7,
-   "expiry": "2027-06",
-   "status": "stock",
-   "bundle_id": "",
-   "note": "",
-   "category": "beer",
-   "min_price_yen": 133
-  },
-  {
-   "id": 22,
-   "brand": "キリン 一番搾り",
-   "volume_ml": 350,
-   "quantity": 7,
-   "expiry": "2027-06",
-   "status": "stock",
-   "bundle_id": "",
-   "note": "",
-   "category": "beer",
-   "min_price_yen": 150
-  },
-  {
    "id": 38,
    "brand": "キリンビール 晴れ風",
    "volume_ml": 350,
@@ -135,18 +99,6 @@
    "note": "2026-12-11引き換え分・缶底で2027.07を確認",
    "category": "beer",
    "min_price_yen": 204
-  },
-  {
-   "id": 40,
-   "brand": "キリン グッドエール",
-   "volume_ml": 350,
-   "quantity": 7,
-   "expiry": "2027-07",
-   "status": "stock",
-   "bundle_id": "",
-   "note": "2026-12-11引き換え分・缶底で2027.07を確認",
-   "category": "beer",
-   "min_price_yen": 150
   },
   {
    "id": 41,
@@ -231,18 +183,6 @@
    "note": "",
    "category": "chuhai",
    "min_price_yen": 100
-  },
-  {
-   "id": 45,
-   "brand": "サッポロ エーデルピルス",
-   "volume_ml": 350,
-   "quantity": 1,
-   "expiry": "2027-10",
-   "status": "stock",
-   "bundle_id": "",
-   "note": "2026-12-14現物写真で登録・缶底で2027.10を確認",
-   "category": "beer",
-   "min_price_yen": 150
   },
   {
    "id": 26,
@@ -574,6 +514,57 @@
      "quantity": 2,
      "expiry": "2027-05",
      "note": "第4弾16本セット",
+     "category": "beer"
+    }
+   ]
+  },
+  {
+   "id": "set05",
+   "title": "【1本169円】一番搾り・グッドエール等！詰め合わせ",
+   "price_yen": 3880,
+   "bottles": 23,
+   "per_bottle_yen": 169,
+   "url": "https://jmty.jp/s/fukuoka/sale-adl/article-1tyv7j",
+   "note": "出品中（12/17 22:17投稿・3880円）",
+   "items": [
+    {
+     "brand": "キリン スプリングバレー豊潤ラガー496",
+     "volume_ml": 350,
+     "quantity": 1,
+     "expiry": "2027-05",
+     "note": "2026-12-14現物写真で登録・缶底で2027.05を確認・第5弾23本セット",
+     "category": "beer"
+    },
+    {
+     "brand": "アサヒスーパードライ ドライクリスタル",
+     "volume_ml": 350,
+     "quantity": 7,
+     "expiry": "2027-06",
+     "note": "第5弾23本セット",
+     "category": "beer"
+    },
+    {
+     "brand": "キリン 一番搾り",
+     "volume_ml": 350,
+     "quantity": 7,
+     "expiry": "2027-06",
+     "note": "第5弾23本セット",
+     "category": "beer"
+    },
+    {
+     "brand": "キリン グッドエール",
+     "volume_ml": 350,
+     "quantity": 7,
+     "expiry": "2027-07",
+     "note": "2026-12-11引き換え分・缶底で2027.07を確認・第5弾23本セット",
+     "category": "beer"
+    },
+    {
+     "brand": "サッポロ エーデルピルス",
+     "volume_ml": 350,
+     "quantity": 1,
+     "expiry": "2027-10",
+     "note": "2026-12-14現物写真で登録・缶底で2027.10を確認・第5弾23本セット",
      "category": "beer"
     }
    ]
